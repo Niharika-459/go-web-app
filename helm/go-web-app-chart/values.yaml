@@ -8,7 +8,7 @@ image:
   repository: niha1911/go-web-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "51255806480"
+  tag: "51273387279"
 
 ingress:
   enabled: false
